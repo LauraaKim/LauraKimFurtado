@@ -1,4 +1,4 @@
-# LauraKimFurtado
+
 # Olá! Eu sou a Laura Kim 
 
 📊 Aspiring Data Analyst
